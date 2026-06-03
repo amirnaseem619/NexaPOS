@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NexaPOS — Smart POS System for Modern Businesses</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ── NAVBAR ── -->
+    <nav id="navbar">
+      <div class="logo">
+        <div class="logo-icon">⚡</div>
+        NexaPOS
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#industries">Solutions</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#integrations">Integrations</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-ghost">Book Demo</a>
+        <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid section-inner">
+        <div class="hero-left">
+          <div class="hero-badge">
+            <span></span> Trusted by 15,000+ businesses worldwide
+          </div>
+          <h1>
+            Smart <span class="accent">POS System</span> for Modern Businesses
+          </h1>
+          <p class="hero-sub">
+            Manage sales, inventory, customers, and analytics in one powerful
+            platform. From counter to cloud — your business, reimagined.
+          </p>
+          <div class="hero-ctas">
+            <a href="#pricing" class="btn btn-primary">🚀 Start Selling</a>
+            <a href="#video" class="btn btn-ghost">▶ Watch Demo</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-num" data-count="15000">0</span>
+              <span class="stat-label">Businesses</span>
+            </div>
+            <div
+              class="stat"
+              style="border-left: 1px solid var(--border); padding-left: 2rem"
+            >
+              <span class="stat-num" data-count="99">0</span>
+              <span class="stat-label">Uptime %</span>
+            </div>
+            <div
+              class="stat"
+              style="border-left: 1px solid var(--border); padding-left: 2rem"
+            >
+              <span class="stat-num" data-count="2400000">0</span>
+              <span class="stat-label">Transactions/day</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="hero-dashboard">
+            <div class="float-card payment">
+              <div
+                class="float-icon"
+                style="background: rgba(50, 213, 131, 0.15)"
+              >
+                💳
+              </div>
+              <div>
+                <div style="font-weight: 600; color: var(--success)">
+                  Payment Received
+                </div>
+                <div style="color: var(--muted); font-size: 0.72rem">
+                  $348.00 via Stripe · Just now
+                </div>
+              </div>
+            </div>
+            <div class="dashboard-card">
+              <div class="dash-header">
+                <span class="dash-title">Sales Overview</span>
+                <span class="dash-badge">● LIVE</span>
+              </div>
+              <div class="mini-chart">
+                <div class="bar" style="height: 40%"></div>
+                <div class="bar" style="height: 65%"></div>
+                <div class="bar" style="height: 45%"></div>
+                <div class="bar" style="height: 80%"></div>
+                <div class="bar" style="height: 55%"></div>
+                <div class="bar" style="height: 90%"></div>
+                <div class="bar active" style="height: 100%"></div>
+                <div class="bar" style="height: 70%"></div>
+                <div class="bar" style="height: 85%"></div>
+                <div class="bar active" style="height: 95%"></div>
+                <div class="bar" style="height: 60%"></div>
+                <div class="bar" style="height: 75%"></div>
+              </div>
+              <div class="dash-metrics">
+                <div class="metric">
+                  <div class="metric-label">Today Revenue</div>
+                  <div class="metric-val up">$12,480</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Orders</div>
+                  <div class="metric-val accent">248</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Avg Order</div>
+                  <div class="metric-val">$50.32</div>
+                </div>
+                <div class="metric">
+                  <div class="metric-label">Growth</div>
+                  <div class="metric-val up">+18.4%</div>
+                </div>
+              </div>
+            </div>
+            <div class="float-card order">
+              <div
+                class="float-icon"
+                style="background: rgba(0, 212, 255, 0.12)"
+              >
+                📦
+              </div>
+              <div>
+                <div style="font-weight: 600; color: var(--accent)">
+                  New Order #1482
+                </div>
+                <div style="color: var(--muted); font-size: 0.72rem">
+                  Table 7 · 3 items · $74.50
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── ANALYTICS ── -->
+    <section id="analytics">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Live Analytics</div>
+          <h2 class="section-title">Real-Time Business Intelligence</h2>
+          <p class="section-sub">
+            Every metric, every transaction — visualized instantly so you can
+            act on insight, not instinct.
+          </p>
+        </div>
+        <div class="analytics-grid">
+          <div class="analytics-main reveal-left">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+              "
+            >
+              <div>
+                <div
+                  style="
+                    font-size: 0.78rem;
+                    color: var(--muted);
+                    text-transform: uppercase;
+                    letter-spacing: 0.08em;
+                  "
+                >
+                  Weekly Revenue
+                </div>
+                <div
+                  style="
+                    font-family: &quot;JetBrains Mono&quot;, monospace;
+                    font-weight: 700;
+                    font-size: 2rem;
+                    margin-top: 0.2rem;
+                  "
+                >
+                  $84,320
+                </div>
+              </div>
+              <div
+                style="
+                  padding: 0.4rem 0.9rem;
+                  border-radius: 8px;
+                  background: rgba(50, 213, 131, 0.12);
+                  color: var(--success);
+                  font-size: 0.8rem;
+                  font-weight: 600;
+                "
+              >
+                ↑ 24.5%
+              </div>
+            </div>
+            <div class="chart-area">
+              <svg
+                class="svg-chart"
+                viewBox="0 0 600 160"
+                preserveAspectRatio="none"
+              >
+                <defs>
+                  <linearGradient id="grad1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6C63FF" stop-opacity="0.4" />
+                    <stop offset="100%" stop-color="#6C63FF" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M0,140 C50,120 80,100 120,90 C160,80 190,110 240,70 C290,30 320,60 370,40 C420,20 460,50 510,30 C540,18 570,10 600,5 L600,160 L0,160Z"
+                  fill="url(#grad1)"
+                />
+                <path
+                  d="M0,140 C50,120 80,100 120,90 C160,80 190,110 240,70 C290,30 320,60 370,40 C420,20 460,50 510,30 C540,18 570,10 600,5"
+                  fill="none"
+                  stroke="#6C63FF"
+                  stroke-width="2.5"
+                />
+                <path
+                  d="M0,150 C60,140 100,130 150,120 C200,110 230,130 280,100 C330,70 360,90 420,75 C470,62 510,80 560,60 L600,50 L600,160 L0,160Z"
+                  fill="url(#grad1)"
+                  opacity=".4"
+                />
+                <path
+                  d="M0,150 C60,140 100,130 150,120 C200,110 230,130 280,100 C330,70 360,90 420,75 C470,62 510,80 560,60 L600,50"
+                  fill="none"
+                  stroke="#00D4FF"
+                  stroke-width="1.5"
+                  stroke-dasharray="5,3"
+                  opacity=".6"
+                />
+              </svg>
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                font-size: 0.73rem;
+                color: var(--muted);
+              "
+            >
+              <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span
+              ><span>Fri</span><span>Sat</span><span>Sun</span>
+            </div>
+          </div>
+          <div class="analytics-side reveal-right">
+            <div class="stat-card">
+              <div class="stat-icon purple">📊</div>
+              <div class="stat-info">
+                <div class="stat-name">Total Orders</div>
+                <div class="stat-value">1,847</div>
+              </div>
+              <div class="stat-change">↑ 12%</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon cyan">🛒</div>
+              <div class="stat-info">
+                <div class="stat-name">Inventory Items</div>
+                <div class="stat-value">4,320</div>
+              </div>
+              <div class="stat-change">↑ 3%</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon green">👥</div>
+              <div class="stat-info">
+                <div class="stat-name">Customers</div>
+                <div class="stat-value">8,204</div>
+              </div>
+              <div class="stat-change">↑ 31%</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon orange">🏪</div>
+              <div class="stat-info">
+                <div class="stat-name">Active Stores</div>
+                <div class="stat-value">12</div>
+              </div>
+              <div class="stat-change">↑ 2 new</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FEATURES ── -->
+    <section id="features" style="background: var(--bg)">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Features</div>
+          <h2 class="section-title">Everything Your Business Needs</h2>
+          <p class="section-sub">
+            Comprehensive tools built for speed, reliability, and growth — all
+            in one beautifully designed system.
+          </p>
+        </div>
+        <div class="features-grid reveal">
+          <div class="feature-card">
+            <div class="feature-icon">📦</div>
+            <div class="feature-name">Inventory Management</div>
+            <div class="feature-desc">
+              Track stock levels in real-time, set low-stock alerts, and
+              automate reordering across all locations.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <div class="feature-name">Barcode Scanning</div>
+            <div class="feature-desc">
+              Lightning-fast barcode and QR scanning for instant product lookup,
+              checkout, and stock updates.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🧾</div>
+            <div class="feature-name">Receipt Printing</div>
+            <div class="feature-desc">
+              Digital and physical receipts with custom branding. Email, SMS, or
+              print — your customers choose.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">👤</div>
+            <div class="feature-name">Customer Management</div>
+            <div class="feature-desc">
+              Build customer profiles, track purchase history, and run loyalty
+              programs that drive repeat business.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🏢</div>
+            <div class="feature-name">Employee Tracking</div>
+            <div class="feature-desc">
+              Clock in/out, performance tracking, and role-based access control
+              for your entire team.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <div class="feature-name">Multi-Store Support</div>
+            <div class="feature-desc">
+              Manage unlimited locations from a single dashboard with
+              consolidated reporting and inventory sync.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">☁️</div>
+            <div class="feature-name">Cloud Backup</div>
+            <div class="feature-desc">
+              Automatic encrypted backups ensure your data is always safe,
+              accessible from anywhere, anytime.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📶</div>
+            <div class="feature-name">Offline Mode</div>
+            <div class="feature-desc">
+              Keep selling even without internet. Transactions sync
+              automatically when connection is restored.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📈</div>
+            <div class="feature-name">Sales Reports</div>
+            <div class="feature-desc">
+              Detailed daily, weekly, monthly reports with drill-down analytics
+              and exportable spreadsheets.
+            </div>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <div class="feature-name">Secure Payments</div>
+            <div class="feature-desc">
+              PCI-DSS compliant payment processing with end-to-end encryption
+              and fraud detection built in.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── INDUSTRIES ── -->
+    <section id="industries">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Industries</div>
+          <h2 class="section-title">Built for Every Business</h2>
+          <p class="section-sub">
+            Whether you run a restaurant or a retail chain, NexaPOS adapts to
+            your workflow perfectly.
+          </p>
+        </div>
+        <div class="industries-grid reveal">
+          <div class="industry-card">
+            <div
+              class="industry-bg"
+              style="background: linear-gradient(135deg, #1a0a00, #0d0800)"
+            ></div>
+            <div class="industry-emoji">🍔</div>
+            <div class="industry-name">Restaurant POS</div>
+            <div class="industry-desc">
+              Table management, order routing & kitchen display
+            </div>
+          </div>
+          <div class="industry-card">
+            <div
+              class="industry-bg"
+              style="background: linear-gradient(135deg, #0a001a, #06000d)"
+            ></div>
+            <div class="industry-emoji">🛍️</div>
+            <div class="industry-name">Retail POS</div>
+            <div class="industry-desc">
+              Inventory, loyalty programs & multi-location sync
+            </div>
+          </div>
+          <div class="industry-card">
+            <div
+              class="industry-bg"
+              style="background: linear-gradient(135deg, #001a0e, #000d07)"
+            ></div>
+            <div class="industry-emoji">☕</div>
+            <div class="industry-name">Café POS</div>
+            <div class="industry-desc">
+              Quick service, modifiers & online ordering
+            </div>
+          </div>
+          <div class="industry-card">
+            <div
+              class="industry-bg"
+              style="background: linear-gradient(135deg, #00101a, #00080d)"
+            ></div>
+            <div class="industry-emoji">💊</div>
+            <div class="industry-name">Pharmacy POS</div>
+            <div class="industry-desc">
+              Prescription tracking, compliance & reporting
+            </div>
+          </div>
+          <div class="industry-card">
+            <div
+              class="industry-bg"
+              style="background: linear-gradient(135deg, #1a001a, #0d000d)"
+            ></div>
+            <div class="industry-emoji">💇</div>
+            <div class="industry-name">Salon POS</div>
+            <div class="industry-desc">
+              Appointments, staff commissions & client profiles
+            </div>
+          </div>
+          <div class="industry-card">
+            <div
+              class="industry-bg"
+              style="background: linear-gradient(135deg, #0a0a00, #060600)"
+            ></div>
+            <div class="industry-emoji">🛒</div>
+            <div class="industry-name">Supermarket POS</div>
+            <div class="industry-desc">
+              High-volume scanning, self-checkout & scales
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PAYMENT METHODS ── -->
+    <section id="payments" style="background: var(--bg)">
+      <div class="section-inner">
+        <div class="payments-inner">
+          <div class="reveal-left">
+            <div class="section-tag">Payments</div>
+            <h2 class="section-title">Accept Every Payment, Everywhere</h2>
+            <p class="section-sub">
+              From contactless tap to crypto — NexaPOS supports all major
+              payment methods with instant settlement.
+            </p>
+            <div class="payment-logos">
+              <div class="pay-logo">💳 Visa</div>
+              <div class="pay-logo">🔵 Mastercard</div>
+              <div class="pay-logo">Apple Pay</div>
+              <div class="pay-logo">🔵 Google Pay</div>
+              <div class="pay-logo">⚡ Stripe</div>
+              <div class="pay-logo">🔷 PayPal</div>
+            </div>
+          </div>
+          <div
+            class="reveal-right"
+            style="display: flex; justify-content: center"
+          >
+            <div class="tap-animation">
+              <div class="tap-ring"></div>
+              <div class="tap-ring"></div>
+              <div class="tap-ring"></div>
+              <div class="tap-center">📲</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ── -->
+    <section id="howitworks">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">How It Works</div>
+          <h2 class="section-title">Up and Running in Minutes</h2>
+          <p class="section-sub">
+            No technical expertise needed. Get your POS running in three simple
+            steps.
+          </p>
+        </div>
+        <div class="steps-grid reveal">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-title">Setup Your Store</div>
+            <div class="step-desc">
+              Create your account, configure your store details, and customize
+              your POS interface to match your brand in minutes.
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-title">Add Your Products</div>
+            <div class="step-desc">
+              Import your catalog via CSV or scan barcodes. Set prices,
+              categories, modifiers, and inventory levels — all at once.
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-title">Start Selling</div>
+            <div class="step-desc">
+              Accept payments, manage orders, track inventory, and watch your
+              analytics grow — all from one beautiful dashboard.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── AI FEATURES ── -->
+    <section id="ai" style="background: var(--bg)">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">AI-Powered</div>
+          <h2 class="section-title">Intelligence Built Into Every Sale</h2>
+          <p class="section-sub">
+            NexaPOS AI learns your business patterns to automate decisions and
+            surface insights you'd otherwise miss.
+          </p>
+        </div>
+        <div class="ai-grid reveal">
+          <div class="ai-card">
+            <div class="ai-glow"></div>
+            <div class="ai-icon">🔮</div>
+            <div class="ai-title">Sales Prediction</div>
+            <div class="ai-desc">
+              AI forecasts daily, weekly and seasonal revenue so you can staff
+              correctly, order optimally, and plan with confidence.
+            </div>
+          </div>
+          <div class="ai-card">
+            <div class="ai-glow"></div>
+            <div class="ai-icon">🚨</div>
+            <div class="ai-title">Smart Inventory Alerts</div>
+            <div class="ai-desc">
+              Never run out of top sellers. AI monitors velocity and
+              automatically suggests reorder quantities before stockouts happen.
+            </div>
+          </div>
+          <div class="ai-card">
+            <div class="ai-glow"></div>
+            <div class="ai-icon">👥</div>
+            <div class="ai-title">Customer Insights</div>
+            <div class="ai-desc">
+              Discover your most valuable customers, predict churn, and generate
+              personalized promotions that bring people back.
+            </div>
+          </div>
+          <div class="ai-card">
+            <div class="ai-glow"></div>
+            <div class="ai-icon">📋</div>
+            <div class="ai-title">Auto-Report Generation</div>
+            <div class="ai-desc">
+              Get daily business health summaries delivered to your inbox — no
+              manual exporting, no spreadsheet wrangling needed.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── VIDEO DEMO ── -->
+    <section id="video" class="video-section">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Product Demo</div>
+          <h2 class="section-title">See NexaPOS in Action</h2>
+          <p class="section-sub">
+            Watch how businesses like yours process sales, track inventory, and
+            grow — all from one dashboard.
+          </p>
+        </div>
+        <div class="video-container reveal">
+          <div class="video-thumb">
+            <button class="play-btn" onclick="this.textContent = '⏸'">▶</button>
+            <div class="video-label">Full Product Walkthrough — 3 min</div>
+            <!-- Decorative dashboard preview lines -->
+            <svg
+              style="
+                position: absolute;
+                inset: 0;
+                width: 100%;
+                height: 100%;
+                opacity: 0.08;
+              "
+              viewBox="0 0 800 450"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <rect
+                x="20"
+                y="20"
+                width="760"
+                height="40"
+                rx="6"
+                fill="#6C63FF"
+              />
+              <rect
+                x="20"
+                y="80"
+                width="240"
+                height="350"
+                rx="6"
+                fill="#00D4FF"
+              />
+              <rect
+                x="280"
+                y="80"
+                width="500"
+                height="160"
+                rx="6"
+                fill="#6C63FF"
+              />
+              <rect
+                x="280"
+                y="260"
+                width="240"
+                height="170"
+                rx="6"
+                fill="#32D583"
+              />
+              <rect
+                x="540"
+                y="260"
+                width="240"
+                height="170"
+                rx="6"
+                fill="#00D4FF"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section id="testimonials">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Testimonials</div>
+          <h2 class="section-title">Loved by 15,000+ Business Owners</h2>
+        </div>
+        <div class="testimonials-grid reveal">
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <div class="testi-text">
+              "NexaPOS transformed our restaurant. Order accuracy improved
+              dramatically and our staff picked it up in under an hour. The
+              kitchen display integration is a game-changer."
+            </div>
+            <div class="testi-author">
+              <div class="avatar p1">S</div>
+              <div>
+                <div class="author-name">Sarah Al-Rashid</div>
+                <div class="author-role">Owner, Flame Kitchen Dubai</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <div class="testi-text">
+              "We run 8 retail stores and NexaPOS is the only system that gives
+              us a true consolidated view. The multi-location inventory sync
+              saves us hours every week."
+            </div>
+            <div class="testi-author">
+              <div class="avatar p2">M</div>
+              <div>
+                <div class="author-name">Marcus Chen</div>
+                <div class="author-role">CEO, StyleGrid Retail</div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="stars">★★★★★</div>
+            <div class="testi-text">
+              "The AI sales prediction feature blew my mind. It accurately
+              forecasted our holiday rush — we were fully stocked, staffed, and
+              made record revenue. Absolutely worth it."
+            </div>
+            <div class="testi-author">
+              <div class="avatar p3">A</div>
+              <div>
+                <div class="author-name">Amara Osei</div>
+                <div class="author-role">Manager, Bloom Café Nairobi</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PRICING ── -->
+    <section id="pricing">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Pricing</div>
+          <h2 class="section-title">Simple, Transparent Pricing</h2>
+          <p class="section-sub">
+            No hidden fees, no surprises. Scale up or down as your business
+            grows.
+          </p>
+        </div>
+        <div class="pricing-grid reveal">
+          <div class="price-card">
+            <div class="plan-name">Starter</div>
+            <div class="plan-price"><span>$</span>29</div>
+            <div class="plan-period">per month, 1 terminal</div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span> 1 Location</li>
+              <li><span class="check">✓</span> Up to 500 products</li>
+              <li><span class="check">✓</span> Basic analytics</li>
+              <li><span class="check">✓</span> Receipt printing</li>
+              <li><span class="check">✓</span> Email support</li>
+            </ul>
+            <button class="price-btn outline">Get Started</button>
+          </div>
+          <div class="price-card featured">
+            <div class="popular-badge">Most Popular</div>
+            <div class="plan-name">Business</div>
+            <div class="plan-price"><span>$</span>79</div>
+            <div class="plan-period">per month, unlimited terminals</div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span> Up to 5 Locations</li>
+              <li><span class="check">✓</span> Unlimited products</li>
+              <li><span class="check">✓</span> AI analytics & reports</li>
+              <li><span class="check">✓</span> Customer loyalty</li>
+              <li><span class="check">✓</span> Employee management</li>
+              <li><span class="check">✓</span> Priority support</li>
+            </ul>
+            <button class="price-btn filled">Start Free Trial</button>
+          </div>
+          <div class="price-card">
+            <div class="plan-name">Enterprise</div>
+            <div class="plan-price" style="font-size: 2.2rem">Custom</div>
+            <div class="plan-period">tailored to your scale</div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span> Unlimited locations</li>
+              <li><span class="check">✓</span> Dedicated account manager</li>
+              <li><span class="check">✓</span> Custom integrations</li>
+              <li><span class="check">✓</span> SLA guarantee</li>
+              <li><span class="check">✓</span> On-site training</li>
+              <li><span class="check">✓</span> 24/7 phone support</li>
+            </ul>
+            <button class="price-btn outline">Contact Sales</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── INTEGRATIONS ── -->
+    <section id="integrations">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Integrations</div>
+          <h2 class="section-title">Works With Your Existing Stack</h2>
+          <p class="section-sub">
+            Connect NexaPOS to 50+ platforms in one click. No developer
+            required.
+          </p>
+        </div>
+        <div class="integrations-wrap reveal">
+          <div class="integration-pill">🛍️ Shopify</div>
+          <div class="integration-pill">🛒 WooCommerce</div>
+          <div class="integration-pill">⚡ Stripe</div>
+          <div class="integration-pill">📊 QuickBooks</div>
+          <div class="integration-pill">💬 Slack</div>
+          <div class="integration-pill">📦 Shipstation</div>
+          <div class="integration-pill">📧 Mailchimp</div>
+          <div class="integration-pill">📱 Twilio SMS</div>
+          <div class="integration-pill">🔷 PayPal</div>
+          <div class="integration-pill">📋 Xero</div>
+          <div class="integration-pill">🔗 Zapier</div>
+          <div class="integration-pill">🌐 Google Analytics</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <div class="section-tag">Contact</div>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-sub">
+            Our team is ready to help you find the right plan and get you
+            selling faster.
+          </p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-val">+1 (800) 123-4567</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-val">hello@nexapos.io</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div>
+                <div class="contact-label">Live Chat</div>
+                <div class="contact-val">Available 24/7</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <div class="contact-label">Headquarters</div>
+                <div class="contact-val">San Francisco, CA, USA</div>
+              </div>
+            </div>
+            <a
+              href="#"
+              class="btn btn-primary"
+              style="margin-top: 0.5rem; width: fit-content"
+              >💬 Start Live Chat</a
+            >
+          </div>
+          <div class="contact-form reveal-right">
+            <div class="form-row">
+              <div class="form-group">
+                <label>First Name</label
+                ><input type="text" placeholder="Amir Naseem" />
+              </div>
+              <div class="form-group">
+                <label>Last Name</label><input type="text" placeholder="Anwar" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email</label
+              ><input type="email" placeholder="khattak@business.com" />
+            </div>
+            <div class="form-group">
+              <label>Business Type</label>
+              <select
+                style="
+                  background: var(--bg);
+                  border: 1px solid var(--border);
+                  border-radius: 10px;
+                  padding: 0.8rem 1rem;
+                  color: var(--text);
+                  font-family: &quot;DM Sans&quot;, sans-serif;
+                  font-size: 0.9rem;
+                  outline: none;
+                "
+              >
+                <option>Restaurant</option>
+                <option>Retail</option>
+                <option>Café</option>
+                <option>Pharmacy</option>
+                <option>Salon</option>
+                <option>Supermarket</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label
+              ><textarea
+                placeholder="Tell us about your business and how we can help..."
+              ></textarea>
+            </div>
+            <button
+              class="btn btn-primary"
+              style="
+                width: 100%;
+                padding: 0.9rem;
+                justify-content: center;
+                font-size: 0.95rem;
+              "
+            >
+              Send Message →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">⚡</div>
+            NexaPOS
+          </div>
+          <p>
+            The most powerful, beautifully designed point of sale system for
+            modern businesses. Built for scale, designed for simplicity.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Roadmap</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Solutions</h4>
+          <ul>
+            <li><a href="#">Restaurant</a></li>
+            <li><a href="#">Retail</a></li>
+            <li><a href="#">Café</a></li>
+            <li><a href="#">Pharmacy</a></li>
+            <li><a href="#">Salon</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div style="font-size: 0.8rem; color: var(--muted)">
+          © 2025 NexaPOS Inc. All rights reserved.
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn">𝕏</a>
+          <a href="#" class="social-btn">in</a>
+          <a href="#" class="social-btn">▶</a>
+          <a href="#" class="social-btn">📘</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
